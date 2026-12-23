@@ -100,6 +100,93 @@ Have the merriest Christmas — you deserve all the love you keep giving everyon
     frameCaption: 'My sister, my biggest supporter',
     wish: 'May 2027 pour back into your life all the love and support you pour into everyone else — and may every one of your dreams come true, just like you’ve helped mine.',
   },
+  {
+    slug: 'dare',
+    name: 'Dare',
+    secret: 'drey',
+    photo: '/recipients/dare.jpg',
+    photoPosition: '53% 25%',
+    welcome: 'To the funniest person in our house — I miss you, bro.',
+    message: `Dear Dare,
+
+Merry Christmas, bro!
+
+I have to be honest — I really miss you. The house is way too quiet without your jokes. Nobody else can turn an ordinary day into a comedy show the way you do.
+
+And those sounds you make… you know the ones. I don't know how you do it, but every single time, I end up laughing so hard I can't breathe. Sometimes one just plays in my head and I start laughing out of nowhere.
+
+Thank you for filling our home with so much laughter. Wherever you are this Christmas, I hope you're laughing as much as you make the rest of us laugh.
+
+Can't wait to see you again — save your best jokes for me.`,
+    frameCaption: 'The family comedian',
+    wish: 'May 2027 be full of reasons to laugh, people who love you, and plenty of time back home with us.',
+  },
+  {
+    slug: 'daniel',
+    name: 'Daniel',
+    aliases: ['dan', 'danny'],
+    secret: 'd2',
+    photo: '/recipients/daniel.jpg',
+    photoPosition: 'center 55%',
+    welcome: 'For the friend who always checks up on me.',
+    message: `Dear Daniel,
+
+Merry Christmas, my friend!
+
+We've been friends for a long time now, and through all of it you've been one of the most consistent people in my life. You always check up on me — sometimes before I even realise I need someone to.
+
+You've supported me with whatever you had, without holding back, and that kind of generosity means more than you know. And your advice? I've lost count of the times I didn't know what step to take next and you helped me see the way. A lot of the good decisions I've made have your voice behind them.
+
+Thank you for being the friend who shows up, gives freely and always tells me the truth. I'm truly grateful for you.
+
+Wishing you a peaceful, joyful Christmas — you deserve every good thing.`,
+    frameCaption: 'A friend for life',
+    wish: 'May 2027 return to you every kindness you’ve shown me — may your own path be clear, your steps be blessed, and your hands always full.',
+  },
+  {
+    slug: 'titilayo',
+    name: 'Titilayo',
+    aliases: ['titi'],
+    secret: 'manager',
+    photo: '/recipients/titilayo.jpg',
+    photoPosition: 'center 32%',
+    welcome: 'For my one and only manager — thank you for not letting me quit.',
+    message: `Dear Titilayo,
+
+Merry Christmas!
+
+You've been my one and only manager and assistant, but honestly, you've been so much more than that. You've supported every decision I've made — even the risky ones — and you never once made me feel alone in them.
+
+There were days I wanted to give up on CodeRise Academy. Days it felt too hard and too slow. You didn't let me. You kept pushing, kept encouraging and kept believing, even when I couldn't. If CodeRise is still standing today, a big part of that is because of you.
+
+Thank you for your patience, your hard work and your faith in me. I don't say it enough, but I see everything you do, and I'm deeply grateful.
+
+I hope this Christmas gives you the rest and joy you so deserve.`,
+    frameCaption: 'The manager who never let me give up',
+    wish: 'May 2027 reward all your hard work and patience — may CodeRise grow beyond what we imagined, and may every good thing you’ve helped build come back to bless you.',
+  },
+  {
+    slug: 'samuel',
+    name: 'Samuel',
+    aliases: ['samuel badewa', 'sam', 'sammy'],
+    secret: 'big sam',
+    photo: '/recipients/samuel.jpg',
+    photoPosition: 'center 32%',
+    welcome: 'For my one good junior brother — we made it.',
+    message: `Dear Samuel,
+
+Merry Christmas, little bro!
+
+You're my one good junior brother, and I want you to know how much I value you. Your love for me has always been genuine — no pretence, no conditions — and that is something I never take for granted.
+
+You've supported me and checked up on me more times than I can count. And I haven't forgotten where we're coming from. We suffered together, and we survived together. Those hard days could have broken us, but they made us closer instead.
+
+Thank you for every bit of support, every call, every check-in, and for standing with me through it all. I'm proud of you, and I'm proud to be your brother.
+
+Enjoy this Christmas, Big Sam — the best days are still ahead of us.`,
+    frameCaption: 'My one good junior brother',
+    wish: 'May 2027 be the year all our struggles turn into testimonies — may doors open for you, may you never lack, and may everything you touch prosper.',
+  },
 ]
 
 /**

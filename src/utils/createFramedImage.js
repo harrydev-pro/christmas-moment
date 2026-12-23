@@ -33,10 +33,10 @@ function focal(position = 'center') {
 }
 
 /** Draw img into the box like CSS object-fit: cover — cropped, never stretched. */
-function drawCover(ctx, img, x, y, w, h, position) {
+function drawCover(ctx, img, x, y, w, h, position, zoom = 1) {
   const iw = img.naturalWidth || img.width
   const ih = img.naturalHeight || img.height
-  const scale = Math.max(w / iw, h / ih)
+  const scale = Math.max(w / iw, h / ih) * Math.max(1, zoom)
   const sw = w / scale
   const sh = h / scale
   const { fx, fy } = focal(position)
@@ -172,7 +172,7 @@ export async function createFramedImage(recipient) {
   ctx.clip()
   const img = await loadImage(recipient.photo)
   if (img) {
-    drawCover(ctx, img, px, py, pw, ph, recipient.photoPosition)
+    drawCover(ctx, img, px, py, pw, ph, recipient.photoPosition, recipient.photoZoom)
   } else {
     const g = ctx.createRadialGradient(W / 2, py + ph * 0.4, 20, W / 2, py + ph * 0.4, ph)
     g.addColorStop(0, '#1f6b4f')
