@@ -28,7 +28,6 @@ export const sender = {
   shortName: 'Skipper',
   photo: '/me.jpg',
   photoPosition: '49% 27%',
-  photoZoom: 1.55, // optional: zoom in on the face (1 = no zoom)
   greeting: `Merry Christmas to my wonderful friends and family!
 
 This year I wanted to give each of you something a little more personal — a few surprises wrapped just for you, to say thank you for the laughter, the love and the memories.
@@ -255,6 +254,28 @@ Thank you for your love, your prayers, your laughter and for always being family
 I hope this Christmas fills your heart with joy and reminds you how deeply loved you are.`,
     frameCaption: 'My lovely sister',
     wish: 'May 2027 bring you everything your heart is praying for — favour in every room you walk into, peace in your home, and joy that overflows.',
+  },
+  {
+    slug: 'daddy-tiwa',
+    name: 'Daddy Tiwa',
+    aliases: ['tiwa', 'daddytiwa'],
+    secret: 'emo',
+    photo: '/recipients/daddy-tiwa.jpg',
+    photoPosition: 'center 0%',
+    welcome: 'For my big bro — I miss you more than you know.',
+    message: `Dear Daddy Tiwa,
+
+Merry Christmas, big bro!
+
+First things first — I miss you. Truly. Distance has a way of reminding you who really matters, and you're right at the top of that list.
+
+You've supported me in more ways than I can count. Whenever I've needed a push, a word of advice or a helping hand, you've been there for me without me ever having to beg. You carry the big brother role with so much grace and generosity, and I look up to you more than I usually admit.
+
+Thank you for always looking out for me, for believing in me, and for being the kind of brother everyone wishes they had. I'm proud to call you mine.
+
+Enjoy this Christmas to the fullest — and know that back home, your little brother is thinking of you and can't wait to see you again.`,
+    frameCaption: 'My big bro, my support system',
+    wish: 'May 2027 multiply everything you’ve given out — more success, more good health, more open doors, and plenty of moments together with family.',
   },
 ]
 

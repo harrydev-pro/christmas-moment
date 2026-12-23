@@ -57,12 +57,11 @@ export const sender = {
   shortName: 'Skipper',              // used to sign letters and wishes
   photo: '/me.jpg',                 // your picture, in public/me.jpg
   photoPosition: '49% 27%',         // where your face is in the photo (x% y%)
-  photoZoom: 1.55,                  // zoom towards your face inside the wreath
   greeting: `Merry Christmas to my wonderful friends and family! …`,
 }
 ```
 
-To change your photo, replace `public/me.jpg` with a new picture of the same name. If the new face sits somewhere else in the picture, adjust `photoPosition` and `photoZoom`.
+To change your photo, replace `public/me.jpg` with a new picture of the same name. If the new face sits somewhere else in the picture, adjust `photoPosition`. Avoid `photoZoom`: it stretches the photo and makes it blurry.
 
 ## Gift 3: wishes for 2027 (write once)
 
