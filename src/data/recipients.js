@@ -187,6 +187,75 @@ Enjoy this Christmas, Big Sam — the best days are still ahead of us.`,
     frameCaption: 'My one good junior brother',
     wish: 'May 2027 be the year all our struggles turn into testimonies — may doors open for you, may you never lack, and may everything you touch prosper.',
   },
+  {
+    slug: 'frisic',
+    name: 'Frisic',
+    aliases: ['frisic jankavs', 'jankavs'],
+    secret: 'mentor',
+    photo: '/recipients/frisic.jpg',
+    photoPosition: 'center 25%',
+    welcome: 'For my mentor, my partner and one of my biggest blessings.',
+    message: `Dear Frisic,
+
+Merry Christmas!
+
+I don't think words will ever fully capture what you mean to me, but I want to try.
+
+You taught me to code. You've partnered with me on every project I've taken on, and you've stood beside me through all of it — the wins and the hard days. When I needed support, financially and otherwise, you were there without hesitation. And you've always believed in my dreams, sometimes even more than I did.
+
+A mentor teaches you skills. You've done that, and so much more. You've shown me what it looks like to invest in someone and to keep showing up for them. So much of what I've built, and who I'm becoming, carries your fingerprints.
+
+Thank you for standing by me. I'm truly happy and grateful to have you in my life.
+
+Wishing you a warm, peaceful and joyful Christmas.`,
+    frameCaption: 'My mentor, my partner, my blessing',
+    wish: 'May 2027 bring back to you every good thing you’ve invested in others — success in all you do, good health, and the joy of watching the people you’ve lifted rise higher.',
+  },
+  {
+    slug: 'elizabeth',
+    name: 'Elizabeth',
+    aliases: ['liz', 'eliza', 'beth'],
+    secret: 'lizzy',
+    photo: '/recipients/elizabeth.jpg',
+    photoPosition: 'center 18%',
+    welcome: 'To the love of my life — this one is all for you.',
+    message: `My dearest Elizabeth,
+
+Merry Christmas, my love.
+
+Of all the gifts on this website, this one was the hardest to write — because there's no way to fit everything I feel for you into a few lines. But I'll try.
+
+You make ordinary days feel special. Your smile is my favourite thing to see, and your voice is my favourite sound. When life gets heavy, being with you makes everything feel lighter, and when something good happens, you're the first person I want to tell.
+
+I don't just love you — I truly love you. I love who you are, the way you care, the way you carry yourself, and the way you make me want to be a better man every single day.
+
+Thank you for choosing me, for your patience and for your love. I don't take any of it for granted.
+
+I'm so grateful I get to spend this Christmas loving you. Here's to many, many more together.`,
+    frameCaption: 'My love, my favourite person',
+    wish: 'May 2027 wrap you in love, peace and happiness — and may I get to spend every single day of it making you smile.',
+  },
+  {
+    slug: 'ojasope',
+    name: 'Ojasope',
+    secret: 'sheyi',
+    photo: '/recipients/ojasope.jpg',
+    photoPosition: 'center 45%',
+    welcome: 'For my lovely sister — wrapped with all my love.',
+    message: `Dear Ojasope,
+
+Merry Christmas, my lovely sister!
+
+I don't say it often enough, so let me say it here where you can keep it: I'm so blessed to have you as my sister.
+
+You bring a special kind of brightness wherever you go — that smile, that confidence, that way you make people feel at home around you. Growing up with you has given me some of my best memories, and having you in my life still makes everything better.
+
+Thank you for your love, your prayers, your laughter and for always being family in the truest sense. Whatever happens, I want you to know your brother is always in your corner, cheering for you.
+
+I hope this Christmas fills your heart with joy and reminds you how deeply loved you are.`,
+    frameCaption: 'My lovely sister',
+    wish: 'May 2027 bring you everything your heart is praying for — favour in every room you walk into, peace in your home, and joy that overflows.',
+  },
 ]
 
 /**
